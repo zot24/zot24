@@ -63,8 +63,7 @@ I run [**Motty**](https://motty.io) — a boutique software studio, est. 2012. C
 ## 🚀 Currently Building
 
 - 🍎 **[cadence](https://github.com/zot24/cadence)** — A native macOS menu-bar app to visualize, edit, monitor, and track the scheduled jobs on your Mac · `Swift`
-- 🍎 **[dewey](https://github.com/zot24/dewey)** — Your wiki's librarian, on the desktop. · `Swift`
-- 🦀 **[nworth](https://github.com/zot24/nworth)** — Self-hosted personal portfolio tracker with first-class support for AI agents. · `Docker` `Rust`
+- 📦 **[umbrel-apps](https://github.com/zot24/umbrel-apps)** — Custom apps for Umbrel.
 - 🦀 **[zskills](https://github.com/zot24/zskills)** — A declarative package manager for agentic coding CLIs — skills, plugins, and MCP servers managed from a single TOML manifest. · `Rust`
 
 <sub>[![mapped by zot24/mercator](https://img.shields.io/badge/mapped_by-zot24%2Fmercator-2563eb?style=flat-square&logo=rust&logoColor=white)](https://github.com/zot24/mercator)</sub>
